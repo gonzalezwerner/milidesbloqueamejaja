@@ -14,13 +14,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;touch-action:no
 #c2{position:fixed;inset:0;z-index:3;pointer-events:none;transform:scaleX(-1)}
 #c3{position:fixed;inset:0;z-index:4;pointer-events:none}
 #cg{position:fixed;inset:0;z-index:5;pointer-events:none}/* glitch canvas */
-
+ 
 /* POSTFX */
 #vig{position:fixed;inset:0;z-index:6;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 20%,rgba(0,0,15,.92) 100%)}
 #scn{position:fixed;inset:0;z-index:6;pointer-events:none;opacity:.07;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,255,200,.05) 2px,rgba(0,255,200,.05) 3px)}
 #rgb{position:fixed;inset:-6px;z-index:7;pointer-events:none;opacity:0;transition:opacity .15s;mix-blend-mode:screen}
 #rgb.on{opacity:1}
-
+ 
 /* HUD */
 #hud{position:fixed;inset:0;z-index:15;pointer-events:none;font-family:'Orbitron',monospace}
 .hc{position:absolute;width:88px;height:88px}
@@ -44,7 +44,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;touch-action:no
 .htxt.tr{top:14px;right:108px;text-align:right}
 .htxt.bl{bottom:14px;left:108px}
 .htxt.br{bottom:14px;right:108px;text-align:right}
-
+ 
 /* TOP CENTER STATUS BAR */
 #topbar{position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:16;pointer-events:none;padding:10px 30px;background:linear-gradient(180deg,rgba(0,0,12,.9),transparent);text-align:center}
 #topbar-line{height:1px;background:linear-gradient(90deg,transparent,rgba(0,255,180,.5),transparent);margin-bottom:6px}
@@ -52,7 +52,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;touch-action:no
 .tbi{display:flex;align-items:center;gap:5px}
 .tbdot{width:4px;height:4px;border-radius:50%;background:#00ffb4;box-shadow:0 0 6px #00ffb4;animation:tb 1.2s infinite}
 @keyframes tb{0%,100%{opacity:1}50%{opacity:.15}}
-
+ 
 /* SMILE METER — floating near face */
 #smbox{position:fixed;z-index:16;pointer-events:none;opacity:0;transition:opacity .4s;transform:translateX(-50%)}
 #smbox.on{opacity:1}
@@ -63,7 +63,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000;touch-action:no
 .smbar{width:130px;height:4px;background:rgba(0,255,180,.1);border-radius:2px;overflow:hidden;margin-bottom:4px}
 .smfill{height:100%;background:linear-gradient(90deg,#00ffb4,#00bbff,#aa00ff);border-radius:2px;width:0%;transition:width .08s}
 .smemoji{font-size:18px;text-align:center;line-height:1}
-
+ 
 /* CARD */
 #card{position:fixed;bottom:0;left:0;right:0;z-index:20;padding:16px 16px 36px;background:linear-gradient(0deg,rgba(0,2,14,.99) 42%,rgba(0,2,14,.94) 70%,transparent 100%);transform:translateY(105%);transition:transform 1s cubic-bezier(.16,1,.3,1)}
 #card.show{transform:translateY(0)}
@@ -75,21 +75,21 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
 @keyframes ghue{0%{background-position:0% 50%}100%{background-position:400% 50%}}
 .sub{font-size:11px;font-weight:100;color:rgba(150,230,255,.4);line-height:1.65;margin:7px 0 11px;letter-spacing:.04em}
 .sub b{color:rgba(200,240,255,.75);font-weight:300}
-
+ 
 .pills{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}
 .pill{padding:4px 9px;border:1px solid rgba(0,200,255,.12);border-radius:20px;font-family:'Orbitron',monospace;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:rgba(0,220,200,.55)}
-
+ 
 .smcta{text-align:center;padding:9px;border:1px solid rgba(0,255,180,.18);border-radius:3px;background:rgba(0,255,180,.02);margin-bottom:9px;position:relative;overflow:hidden}
 .smcta::before{content:'';position:absolute;top:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(0,255,180,.6),transparent)}
 .smctat{font-family:'Orbitron',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:rgba(0,255,180,.7)}
 .smctas{font-size:10px;font-weight:100;color:rgba(0,200,180,.35);margin-top:2px}
-
+ 
 .btn{width:100%;padding:15px;background:transparent;border:1px solid rgba(0,200,255,.4);color:#fff;font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;overflow:hidden;cursor:pointer;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:all .3s;position:relative}
 .btn::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(0,255,180,.06),transparent);transform:translateX(-200%);transition:transform .5s}
 .btn:hover{border-color:rgba(0,255,180,.8);box-shadow:0 0 28px rgba(0,200,255,.18)}
 .btn:hover::after{transform:translateX(200%)}
 .btn:active{transform:scale(.985)}
-
+ 
 /* INTRO */
 #intro{position:fixed;inset:0;z-index:80;background:#000005;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity 1.2s}
 #intro.gone{opacity:0;pointer-events:none}
@@ -103,7 +103,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
 .cbtn::before{content:'⚡ ';position:absolute;left:-30px;transition:left .3s}
 .cbtn:hover{background:rgba(0,255,180,.06);border-color:rgba(0,255,180,.95);box-shadow:0 0 22px rgba(0,255,180,.12);padding-left:46px}
 .cbtn:hover::before{left:14px}
-
+ 
 #ldseq{display:none;flex-direction:column;align-items:center;gap:11px}
 .ldt{font-family:'Orbitron',monospace;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(0,255,180,.6);animation:ig .4s ease var(--d,0s) both}
 @keyframes ig{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
@@ -111,7 +111,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
 .lbar{width:180px;height:1px;background:rgba(0,255,180,.1);overflow:hidden;position:relative}
 .lbar::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,#00ffb4,transparent);animation:lscan 1.4s ease 1.4s forwards;transform:translateX(-110%)}
 @keyframes lscan{to{transform:translateX(110%)}}
-
+ 
 /* CELEBRATE */
 #cel{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,12,.93);backdrop-filter:blur(20px);opacity:0;pointer-events:none;transition:opacity .9s}
 #cel.show{opacity:1;pointer-events:all}
@@ -137,7 +137,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
 <canvas id="cg"></canvas><!-- glitch/extra FX -->
 <div id="vig"></div><div id="scn"></div>
 <div id="rgb"></div>
-
+ 
 <div id="hud">
   <div class="hc tl"></div><div class="hc tr"></div><div class="hc bl"></div><div class="hc br"></div>
   <div class="htxt tl">GOD MODE v∞<br><span id="clk">--:--:--</span><br><span id="fpsd">60 FPS</span></div>
@@ -145,7 +145,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
   <div class="htxt bl">SMILE <span id="spct">0</span>%<br>PTS <span id="pcnt">0</span><br>FW ACTIVE</div>
   <div class="htxt br">GLSL+WGSL<br>40K PARTICLES<br>GALAXY ORBIT</div>
 </div>
-
+ 
 <div id="topbar">
   <div id="topbar-line"></div>
   <div id="topbar-txt">
@@ -154,7 +154,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
     <div class="tbi"><div class="tbdot" style="animation-delay:.6s;background:#aa00ff;box-shadow:0 0 6px #aa00ff"></div><span>FIREWORKS ON</span></div>
   </div>
 </div>
-
+ 
 <div id="smbox">
   <div class="sminner">
     <div class="smtop"><span class="smlbl">SMILE</span><span class="smpct" id="smpct">0%</span></div>
@@ -162,7 +162,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
     <div class="smemoji" id="smemo">😐</div>
   </div>
 </div>
-
+ 
 <div id="intro">
   <div id="cprompt" class="show">
     <div class="cico">🤖</div>
@@ -176,7 +176,7 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
     <div class="lbar"></div>
   </div>
 </div>
-
+ 
 <div id="card">
   <div class="ctag"><div class="sdot"></div><div class="ctt">IA detectó tu cara — Señal del cosmos</div></div>
   <h1>OYE,<br><span class="gfx">DESBLOQUÉAME</span><br>JAJAJA 😭</h1>
@@ -194,14 +194,14 @@ h1{font-family:'Orbitron',monospace;font-size:clamp(18px,6.5vw,42px);font-weight
   <div class="smcta"><div class="smctat">😄 SONRÍE → Fuegos artificiales instantáneos</div><div class="smctas">La IA detecta tu sonrisa y explota el cosmos</div></div>
   <button class="btn" id="mainBtn">⚡ DESBLOQUEAR — EL COSMOS LO EXIGE</button>
 </div>
-
+ 
 <div id="cel">
   <div class="crs"><div class="cr"></div><div class="cr"></div><div class="cr"></div><div class="cr"></div><div class="cr"></div></div>
   <div class="cemoji">🌟</div>
   <div class="ctit2">¡GRACIAS!</div>
   <div class="csub2">La IA lo confirmó: eres la mejor del cosmos.<br>Nunca lo dudé. Bueno, sí. Un poco. Pero ya no.</div>
 </div>
-
+ 
 <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core@3.9.0/dist/tf-core.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter@3.9.0/dist/tf-converter.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl@3.9.0/dist/tf-backend-webgl.min.js"></script>
@@ -219,12 +219,12 @@ const S={
   celeb:false, cardOn:false,
   fps:0, _ff:0, _ft:performance.now()
 };
-
+ 
 // ── CANVASES ──
 const vid=document.getElementById('v');
 const c2=document.getElementById('c2'), cx=c2.getContext('2d');
 const cg=document.getElementById('cg'), gx=cg.getContext('2d');
-
+ 
 function rsz(){
   c2.width=cg.width=innerWidth;
   c2.height=cg.height=innerHeight;
@@ -232,13 +232,13 @@ function rsz(){
   cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();
 }
 window.addEventListener('resize',rsz);
-
+ 
 // Clock
 setInterval(()=>{
   const n=new Date();
   document.getElementById('clk').textContent=[n.getHours(),n.getMinutes(),n.getSeconds()].map(v=>(''+v).padStart(2,'0')).join(':');
 },1000);
-
+ 
 // ══════════════════════════════════════════════════════════
 // THREE.JS
 // ══════════════════════════════════════════════════════════
@@ -250,7 +250,7 @@ const scene=new THREE.Scene();
 scene.fog=new THREE.FogExp2(0x000010,.006);
 const cam=new THREE.PerspectiveCamera(65,innerWidth/innerHeight,.01,3000);
 cam.position.set(0,0,20);
-
+ 
 // ── BH SHADER ──
 const BHV=`varying vec2 vU;varying float vR;uniform float T;
 void main(){vU=uv;vec3 p=position;
@@ -277,10 +277,10 @@ col+=vec3(1.,0.,.9)*pl*ring*.25*(1.+smile);
 col+=vec3(.5,1.,0.)*tw*ring*.15*smile;
 float alpha=(ring*1.3+glow*.65)*smoothstep(9.,1.1,r);
 gl_FragColor=vec4(col,clamp(alpha*.96,0.,1.));}`;
-
+ 
 const dMat=new THREE.ShaderMaterial({vertexShader:BHV,fragmentShader:BHF,uniforms:{T:{value:0},smile:{value:0},phase:{value:0}},transparent:true,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending});
 const dGeo=new THREE.RingGeometry(1.3,7.,200,80);
-
+ 
 const BHG=new THREE.Group(); BHG.position.set(3.8,-1.2,-3); scene.add(BHG);
 const BHD=[];
 [[1.18,0,0,1],[1.08,0,.88,.6],[1.32,.45,-.72,.4]].forEach(([rx,ry,rz,sc])=>{
@@ -293,7 +293,7 @@ BHG.add(new THREE.Mesh(new THREE.SphereGeometry(1.72,32,32),new THREE.ShaderMate
   fragmentShader:`varying vec3 vN;uniform float smile;void main(){float r=pow(1.-abs(dot(vN,vec3(0,0,1))),1.9);vec3 c=mix(vec3(0.,.8,1.),vec3(1.,0.,.8),smile);gl_FragColor=vec4(c,r*(.5+smile*.4));}`,
   uniforms:{smile:{value:0}},transparent:true,side:THREE.BackSide,blending:THREE.AdditiveBlending,depthWrite:false
 })));
-
+ 
 // ── PORTAL RINGS ──
 const prings=[];
 for(let i=0;i<10;i++){
@@ -301,7 +301,7 @@ for(let i=0;i<10;i++){
   m.position.copy(BHG.position);m.rotation.x=1.15+i*.05;m.rotation.z=i*.28;m.userData.sp=(.003+i*.0004)*(i%2?1:-1);
   scene.add(m);prings.push(m);
 }
-
+ 
 // ── GALAXY 5 LAYERS ──
 function mkGal(n,rMax,arms,c1,c2,sz,zo,opa){
   const p=new Float32Array(n*3),c=new Float32Array(n*3);
@@ -325,14 +325,14 @@ const gals=[
   mkGal(2000,8,5,0x00ffaa,0xff00aa,.022,-10,.9),
 ];
 gals.forEach(g=>scene.add(g));
-
+ 
 // ── WARP STARS ──
 const WN=1200,wG=new THREE.BufferGeometry();
 const wP=new Float32Array(WN*3),wV=new Float32Array(WN);
 for(let i=0;i<WN;i++){wP[i*3]=(Math.random()-.5)*40;wP[i*3+1]=(Math.random()-.5)*30;wP[i*3+2]=Math.random()*28-14;wV[i]=.012+Math.random()*.04;}
 wG.setAttribute('position',new THREE.BufferAttribute(wP,3));
 scene.add(new THREE.Points(wG,new THREE.PointsMaterial({color:0xaaddff,size:.05,transparent:true,opacity:.5})));
-
+ 
 // ── BACKGROUND STARS ──
 (()=>{
   const n=3000,p=new Float32Array(n*3);
@@ -340,7 +340,7 @@ scene.add(new THREE.Points(wG,new THREE.PointsMaterial({color:0xaaddff,size:.05,
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));
   scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xccddff,size:.15,transparent:true,opacity:.4})));
 })();
-
+ 
 // ── FACE ORBIT PARTICLES (480 in 4 rings) ──
 const OP_RINGS=4, OP_PER=120, OP_TOT=OP_RINGS*OP_PER;
 const opG=new THREE.BufferGeometry();
@@ -359,7 +359,7 @@ opG.setAttribute('position',new THREE.BufferAttribute(opP,3));
 opG.setAttribute('color',new THREE.BufferAttribute(opC,3));
 const opMesh=new THREE.Points(opG,new THREE.PointsMaterial({size:.1,vertexColors:true,transparent:true,opacity:.9,sizeAttenuation:true,blending:THREE.AdditiveBlending,depthWrite:false}));
 scene.add(opMesh);
-
+ 
 // ── FACE GLOW SPHERE ──
 const fGS=new THREE.Mesh(new THREE.SphereGeometry(2.4,32,32),new THREE.ShaderMaterial({
   vertexShader:`varying vec3 vN;void main(){vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
@@ -367,17 +367,17 @@ const fGS=new THREE.Mesh(new THREE.SphereGeometry(2.4,32,32),new THREE.ShaderMat
   uniforms:{smile:{value:0},T:{value:0}},transparent:true,side:THREE.BackSide,blending:THREE.AdditiveBlending,depthWrite:false
 }));
 scene.add(fGS);
-
+ 
 // ── HALO RING ──
 const haloMat=new THREE.MeshBasicMaterial({color:0x00ffcc,transparent:true,opacity:0,blending:THREE.AdditiveBlending});
 const haloMesh=new THREE.Mesh(new THREE.TorusGeometry(3.2,.02,8,200),haloMat);
 scene.add(haloMesh);
-
+ 
 // ── 2ND HALO ──
 const halo2Mat=new THREE.MeshBasicMaterial({color:0xaa00ff,transparent:true,opacity:0,blending:THREE.AdditiveBlending});
 const halo2Mesh=new THREE.Mesh(new THREE.TorusGeometry(2.5,.015,8,200),halo2Mat);
 scene.add(halo2Mesh);
-
+ 
 // ── FLOATING CRYSTALS ──
 const crystals=[];
 for(let i=0;i<80;i++){
@@ -387,7 +387,237 @@ for(let i=0;i<80;i++){
   m.userData={rx:(Math.random()-.5)*.016,ry:(Math.random()-.5)*.014,vx:(Math.random()-.5)*.004,vy:(Math.random()-.5)*.003};
   scene.add(m);crystals.push(m);
 }
-
+ 
+// ══════════════════════════════════════════════════════════
+// ❤️ 3D HEARTS ON EYES — custom heart geometry + shader
+// ══════════════════════════════════════════════════════════
+ 
+// Build heart shape geometry from parametric curve
+function buildHeartGeo(size, segments){
+  const shape = new THREE.Shape();
+  // Classic heart parametric: scaled to [-size, size]
+  const pts = [];
+  for(let i=0; i<=segments; i++){
+    const t = (i/segments) * Math.PI * 2;
+    const x =  size * 16 * Math.pow(Math.sin(t), 3) / 16;
+    const y =  size * (13*Math.cos(t) - 5*Math.cos(2*t) - 2*Math.cos(3*t) - Math.cos(4*t)) / 16;
+    pts.push(new THREE.Vector2(x, y));
+  }
+  shape.setFromPoints(pts);
+  const extSettings = { depth: size*.55, bevelEnabled: true, bevelThickness: size*.12, bevelSize: size*.1, bevelSegments: 6 };
+  return new THREE.ExtrudeGeometry(shape, extSettings);
+}
+ 
+// Heart shader material — glowing, animated, iridescent
+const heartVS = `
+  varying vec3 vN;
+  varying vec3 vP;
+  varying vec2 vUv;
+  uniform float T;
+  uniform float beat;
+  void main(){
+    vN = normalize(normalMatrix * normal);
+    vP = position;
+    vUv = uv;
+    vec3 p = position;
+    // Heartbeat pulse deforms the mesh outward along normal
+    p += normal * sin(T * 8.0) * beat * 0.06;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);
+  }
+`;
+const heartFS = `
+  varying vec3 vN;
+  varying vec3 vP;
+  varying vec2 vUv;
+  uniform float T;
+  uniform float beat;
+  uniform float smile;
+  void main(){
+    // Base hot pink/red gradient
+    float rim = pow(1.0 - abs(dot(vN, vec3(0.0, 0.0, 1.0))), 1.4);
+    float pulse = 0.5 + sin(T * 8.0) * 0.5;
+    float depth = (vP.y + 1.0) * 0.5;
+ 
+    // Core colour: deep red → hot pink → white at rim
+    vec3 red    = vec3(1.0, 0.05, 0.2);
+    vec3 pink   = vec3(1.0, 0.3,  0.6);
+    vec3 white  = vec3(1.0, 0.85, 0.95);
+    vec3 gold   = vec3(1.0, 0.85, 0.2);
+ 
+    vec3 col = mix(red, pink, depth);
+    col = mix(col, white, rim * 0.6);
+    // Gold shimmer on smile
+    col = mix(col, gold, smile * pulse * 0.4);
+    // Rainbow iridescence on rim
+    float irid = sin(rim * 12.0 + T * 3.0) * 0.5 + 0.5;
+    col += vec3(irid * 0.15, irid * 0.05, irid * 0.2) * smile;
+ 
+    float alpha = 0.88 + rim * 0.12 + beat * pulse * 0.1;
+    gl_FragColor = vec4(col, alpha);
+  }
+`;
+ 
+const heartMatL = new THREE.ShaderMaterial({
+  vertexShader: heartVS, fragmentShader: heartFS,
+  uniforms: { T:{value:0}, beat:{value:0}, smile:{value:0} },
+  transparent: true, side: THREE.FrontSide
+});
+const heartMatR = new THREE.ShaderMaterial({
+  vertexShader: heartVS, fragmentShader: heartFS,
+  uniforms: { T:{value:0}, beat:{value:0}, smile:{value:0} },
+  transparent: true, side: THREE.FrontSide
+});
+ 
+const heartGeo = buildHeartGeo(0.28, 80);
+ 
+const heartL = new THREE.Mesh(heartGeo, heartMatL);
+const heartR = new THREE.Mesh(heartGeo, heartMatR);
+heartL.visible = false; heartR.visible = false;
+scene.add(heartL); scene.add(heartR);
+ 
+// Glow halo around each heart (additive back-face sphere)
+function makeHeartGlow(color){
+  return new THREE.Mesh(
+    new THREE.SphereGeometry(0.42, 16, 16),
+    new THREE.ShaderMaterial({
+      vertexShader:`varying vec3 vN;void main(){vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+      fragmentShader:`varying vec3 vN;uniform vec3 col;uniform float beat;uniform float T;void main(){float r=pow(1.-abs(dot(vN,vec3(0,0,1))),1.8);float p=0.5+sin(T*8.)*0.5;gl_FragColor=vec4(col,r*(0.55+beat*p*0.45));}`,
+      uniforms:{col:{value:new THREE.Color(color)},beat:{value:0},T:{value:0}},
+      transparent:true, side:THREE.BackSide, blending:THREE.AdditiveBlending, depthWrite:false
+    })
+  );
+}
+const glowL = makeHeartGlow(0xff2255); glowL.visible=false; scene.add(glowL);
+const glowR = makeHeartGlow(0xff2255); glowR.visible=false; scene.add(glowR);
+ 
+// Floating heart mini-particles emitted from each eye on smile
+const HP = 120;
+const hpGeo = new THREE.BufferGeometry();
+const hpPos = new Float32Array(HP*3);
+const hpCol = new Float32Array(HP*3);
+const hpV = [];
+const hpPal = [new THREE.Color(0xff1155),new THREE.Color(0xff44aa),new THREE.Color(0xff88cc),new THREE.Color(0xffbbdd),new THREE.Color(0xffffff)];
+for(let i=0;i<HP;i++){
+  hpPos[i*3]=9999; hpV.push({x:0,y:0,z:0,vx:0,vy:0,vz:0,life:0,maxL:0,active:false});
+  const c=hpPal[i%hpPal.length]; hpCol[i*3]=c.r;hpCol[i*3+1]=c.g;hpCol[i*3+2]=c.b;
+}
+hpGeo.setAttribute('position',new THREE.BufferAttribute(hpPos,3));
+hpGeo.setAttribute('color',new THREE.BufferAttribute(hpCol,3));
+scene.add(new THREE.Points(hpGeo, new THREE.PointsMaterial({
+  size:.07, vertexColors:true, transparent:true, opacity:.95,
+  sizeAttenuation:true, blending:THREE.AdditiveBlending, depthWrite:false
+})));
+ 
+function emitHeartParticle(wx,wy,wz){
+  for(let i=0;i<HP;i++){
+    if(!hpV[i].active){
+      const ml=50+Math.random()*60;
+      hpV[i]={x:wx,y:wy,z:wz,vx:(Math.random()-.5)*.04,vy:.025+Math.random()*.07,vz:(Math.random()-.5)*.03,life:ml,maxL:ml,active:true};
+      const c=hpPal[Math.floor(Math.random()*hpPal.length)];
+      hpCol[i*3]=c.r; hpCol[i*3+1]=c.g; hpCol[i*3+2]=c.b;
+      return;
+    }
+  }
+}
+ 
+// Beat tracker — syncs heartbeat to ~72 BPM (every ~0.83s)
+let heartBeat=0, heartBeatDir=1, lastBeat=0;
+function tickBeat(T){
+  const bpm=72+S.smile*40; // faster when smiling
+  const beatInterval=60/bpm;
+  if(T-lastBeat>beatInterval){ lastBeat=T; heartBeat=1.0; }
+  heartBeat=Math.max(0, heartBeat-0.045);
+  return heartBeat;
+}
+ 
+// Screen → world coord helper (same formula used for orbit particles)
+function screenToWorld(sx,sy){
+  return {
+    x: sx/innerWidth*26-13,
+    y: -(sy/innerHeight*20-10),
+    z: 1.5  // slightly in front of face
+  };
+}
+ 
+function updateHearts(T){
+  const beat = tickBeat(T/2/Math.PI * 2); // T advances at .007/frame
+ 
+  // Iris landmarks: 468=left iris center, 473=right iris center (mediapipe)
+  const liLm = S.lm[468]||S.lm[159];
+  const riLm = S.lm[473]||S.lm[386];
+  const visible = S.faceFound && S.lm.length > 400;
+ 
+  heartL.visible = glowL.visible = visible;
+  heartR.visible = glowR.visible = visible;
+ 
+  if(visible && liLm && riLm){
+    // Convert each iris screen coord → 3D world
+    const lw = screenToWorld(liLm.x, liLm.y);
+    const rw = screenToWorld(riLm.x, riLm.y);
+ 
+    // Scale hearts with face size & beat pulse
+    const faceScale = Math.max(0.4, S.fh/innerHeight*5.5);
+    const beatScale = 1.0 + beat * 0.35 + S.smile * 0.25;
+    const sc = faceScale * beatScale;
+ 
+    // Position exactly on each iris, slight z-forward
+    heartL.position.set(lw.x, lw.y, lw.z);
+    heartR.position.set(rw.x, rw.y, rw.z);
+    glowL.position.copy(heartL.position);
+    glowR.position.copy(heartR.position);
+ 
+    // Scale
+    heartL.scale.setScalar(sc); heartR.scale.setScalar(sc);
+    glowL.scale.setScalar(sc*1.3); glowR.scale.setScalar(sc*1.3);
+ 
+    // Rotation: face camera + gentle wobble + tilt with head
+    const tilt = S.tilt*0.5;
+    heartL.rotation.set(Math.PI + Math.sin(T*1.1)*0.08, Math.sin(T*0.7)*0.06 + tilt, Math.PI + tilt);
+    heartR.rotation.set(Math.PI + Math.sin(T*1.3)*0.08, Math.sin(T*0.9)*0.06 + tilt, Math.PI + tilt);
+ 
+    // Update shader uniforms
+    [heartMatL, heartMatR].forEach(m=>{
+      m.uniforms.T.value = T;
+      m.uniforms.beat.value = beat;
+      m.uniforms.smile.value = S.smile;
+    });
+    [glowL.material, glowR.material].forEach(m=>{
+      m.uniforms.beat.value = beat;
+      m.uniforms.T.value = T;
+    });
+ 
+    // Emit sparkle particles when smiling
+    if(S.smile > 0.2 && Math.random() < 0.25 + S.smile * 0.4){
+      emitHeartParticle(lw.x, lw.y, lw.z);
+      emitHeartParticle(rw.x, rw.y, rw.z);
+    }
+    // Extra burst on big smile
+    if(S.smile > 0.7 && Math.random() < 0.15){
+      for(let b=0;b<4;b++){emitHeartParticle(lw.x,lw.y,lw.z);emitHeartParticle(rw.x,rw.y,rw.z);}
+    }
+  }
+ 
+  // Update floating heart particles physics
+  const arr = hpGeo.attributes.position.array;
+  for(let i=0;i<HP;i++){
+    const p=hpV[i];
+    if(p.active){
+      p.x+=p.vx; p.y+=p.vy; p.z+=p.vz;
+      p.vy-=.0008; // gentle float up
+      p.vx+=Math.sin(T*3+i)*.001; // drift
+      p.life--;
+      if(p.life<=0) p.active=false;
+    }
+    arr[i*3]   = p.active ? p.x : 9999;
+    arr[i*3+1] = p.active ? p.y : 9999;
+    arr[i*3+2] = p.active ? p.z : 9999;
+  }
+  hpGeo.attributes.position.needsUpdate=true;
+ 
+  // Opacity of particle cloud fades when no face
+  hpGeo.attributes.color.needsUpdate=true;
+}
+ 
 // ── EYE PARTICLE EMITTERS ──
 const eyePartGeo=new THREE.BufferGeometry();
 const EP=200;
@@ -400,7 +630,7 @@ epGeo.setAttribute('position',new THREE.BufferAttribute(epP,3));
 epGeo.setAttribute('color',new THREE.BufferAttribute(epC,3));
 scene.add(new THREE.Points(epGeo,new THREE.PointsMaterial({size:.08,vertexColors:true,transparent:true,opacity:.9,sizeAttenuation:true,blending:THREE.AdditiveBlending,depthWrite:false})));
 var epGeo;
-
+ 
 function emitEyeParticle(wx,wy,wz){
   for(let i=0;i<EP;i++){
     if(!epV[i].active){
@@ -411,7 +641,7 @@ function emitEyeParticle(wx,wy,wz){
     }
   }
 }
-
+ 
 function updateEyeParticles(lEye,rEye){
   if(S.faceFound&&S.smile>.3){
     if(lEye)emitEyeParticle(lEye.x,lEye.y,lEye.z);
@@ -426,16 +656,281 @@ function updateEyeParticles(lEye,rEye){
   epGeo.attributes.position.needsUpdate=true;
   epGeo.attributes.color.needsUpdate=true;
 }
-
+ 
+// ══════════════════════════════════════════════════════════
+// ⚡ DNA DOUBLE HELIX — orbits around face
+// ══════════════════════════════════════════════════════════
+const DNA_N=120;
+const dnaGeo=new THREE.BufferGeometry();
+const dnaPos=new Float32Array(DNA_N*3);
+const dnaCol=new Float32Array(DNA_N*3);
+for(let i=0;i<DNA_N;i++){
+  const c=i%2===0?new THREE.Color(0x00ffcc):new THREE.Color(0xaa00ff);
+  dnaCol[i*3]=c.r;dnaCol[i*3+1]=c.g;dnaCol[i*3+2]=c.b;
+}
+dnaGeo.setAttribute('position',new THREE.BufferAttribute(dnaPos,3));
+dnaGeo.setAttribute('color',new THREE.BufferAttribute(dnaCol,3));
+const dnaMesh=new THREE.Points(dnaGeo,new THREE.PointsMaterial({size:.14,vertexColors:true,transparent:true,opacity:.9,sizeAttenuation:true,blending:THREE.AdditiveBlending,depthWrite:false}));
+scene.add(dnaMesh);
+// rungs (connecting lines between the two strands)
+const rungLines=[];
+for(let i=0;i<DNA_N/2;i+=3){
+  const lg=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3()]);
+  const lm2=new THREE.LineBasicMaterial({color:new THREE.Color().setHSL(i/(DNA_N/2),1,.7),transparent:true,opacity:.3,blending:THREE.AdditiveBlending});
+  const ll=new THREE.Line(lg,lm2);scene.add(ll);rungLines.push(ll);
+}
+function updateDNA(wx,wy,wz,T,smile){
+  const h=9+smile*3; // helix height
+  const r=1.6+smile*.5;
+  for(let i=0;i<DNA_N;i++){
+    const t=i/DNA_N;
+    const angle=t*Math.PI*6+T*1.2;
+    const strand=i%2===0?0:Math.PI;
+    const y=wy-h*.5+t*h;
+    dnaPos[i*3]  =wx+Math.cos(angle+strand)*r;
+    dnaPos[i*3+1]=y;
+    dnaPos[i*3+2]=wz+Math.sin(angle+strand)*r*.4;
+  }
+  dnaGeo.attributes.position.needsUpdate=true;
+  // update rungs
+  let ri=0;
+  for(let i=0;i<DNA_N/2;i+=3){
+    if(ri>=rungLines.length)break;
+    const a=i*2, b=a+1;
+    const pa=[dnaPos[a*3],dnaPos[a*3+1],dnaPos[a*3+2]];
+    const pb=[dnaPos[b*3],dnaPos[b*3+1],dnaPos[b*3+2]];
+    const arr=rungLines[ri].geometry.attributes.position.array;
+    arr[0]=pa[0];arr[1]=pa[1];arr[2]=pa[2];
+    arr[3]=pb[0];arr[4]=pb[1];arr[5]=pb[2];
+    rungLines[ri].geometry.attributes.position.needsUpdate=true;
+    rungLines[ri].material.opacity=.15+smile*.3;
+    ri++;
+  }
+  dnaMesh.material.opacity=S.faceFound?.9:.1;
+}
+ 
+// ══════════════════════════════════════════════════════════
+// ⚡ LIGHTNING TENDRILS — zap from face outward
+// ══════════════════════════════════════════════════════════
+const lightningLines=[];
+const LIGHTNING_COUNT=12;
+for(let i=0;i<LIGHTNING_COUNT;i++){
+  const segs=8;
+  const pts=[];for(let j=0;j<segs;j++)pts.push(new THREE.Vector3());
+  const lg=new THREE.BufferGeometry().setFromPoints(pts);
+  const lm3=new THREE.LineBasicMaterial({color:new THREE.Color().setHSL(Math.random()*.2+.45,1,.85),transparent:true,opacity:0,blending:THREE.AdditiveBlending});
+  const ll=new THREE.Line(lg,lm3);scene.add(ll);
+  lightningLines.push({line:ll,timer:Math.random()*60,active:false,angle:Math.random()*Math.PI*2,length:1+Math.random()*3});
+}
+function updateLightning(wx,wy,wz,T,smile){
+  lightningLines.forEach((lz,i)=>{
+    lz.timer--;
+    if(lz.timer<=0){lz.timer=20+Math.random()*40*(1-smile*.5);lz.active=true;lz.angle=Math.random()*Math.PI*2;lz.length=2+Math.random()*4+smile*3;}
+    if(!lz.active){lz.line.material.opacity*=.85;return;}
+    const segs=8; const arr=lz.line.geometry.attributes.position.array;
+    let cx2=wx,cy2=wy,cz2=wz;
+    const dx=Math.cos(lz.angle)*lz.length/segs;
+    const dz=Math.sin(lz.angle)*lz.length/segs*.4;
+    for(let j=0;j<segs;j++){
+      arr[j*3]=cx2+(j>0?(Math.random()-.5)*.4:0);
+      arr[j*3+1]=cy2+(Math.random()-.5)*.3;
+      arr[j*3+2]=cz2+(j>0?(Math.random()-.5)*.2:0);
+      cx2+=dx;cy2+=dz*.2;cz2+=dz;
+    }
+    lz.line.geometry.attributes.position.needsUpdate=true;
+    lz.line.material.opacity=.6+smile*.35;
+    lz.line.material.color.setHSL((T*.1+i/LIGHTNING_COUNT)%1,1,.85);
+    if(Math.random()<.3)lz.active=false;
+  });
+}
+ 
+// ══════════════════════════════════════════════════════════
+// 🌊 SHOCKWAVE RINGS — expand from face on smile
+// ══════════════════════════════════════════════════════════
+const shockRings=[];
+function spawnShockRing(wx,wy,wz,hue){
+  if(shockRings.length>8)return;
+  const geo=new THREE.TorusGeometry(.1,0.02,8,80);
+  const mat=new THREE.MeshBasicMaterial({color:new THREE.Color().setHSL(hue,1,.85),transparent:true,opacity:.9,blending:THREE.AdditiveBlending});
+  const mesh=new THREE.Mesh(geo,mat);
+  mesh.position.set(wx,wy,wz);
+  mesh.rotation.x=Math.PI/2+Math.random()*.5;
+  scene.add(mesh);
+  shockRings.push({mesh,r:.1,speed:.18+Math.random()*.12,life:1});
+}
+function updateShockRings(){
+  for(let i=shockRings.length-1;i>=0;i--){
+    const s=shockRings[i];
+    s.r+=s.speed;s.life-=.025;
+    s.mesh.scale.setScalar(s.r);
+    s.mesh.material.opacity=s.life*.7;
+    if(s.life<=0){scene.remove(s.mesh);shockRings.splice(i,1);}
+  }
+}
+ 
+// ══════════════════════════════════════════════════════════
+// 🌌 AURORA RIBBONS — waving behind scene
+// ══════════════════════════════════════════════════════════
+const AURORA_BANDS=5;
+const auroraLines=[];
+for(let b=0;b<AURORA_BANDS;b++){
+  const pts=[];const seg=40;
+  for(let i=0;i<seg;i++)pts.push(new THREE.Vector3((i/seg-.5)*50,b*1.2-4,-18));
+  const geo=new THREE.BufferGeometry().setFromPoints(pts);
+  const mat=new THREE.LineBasicMaterial({color:new THREE.Color().setHSL(b/AURORA_BANDS*.4+.45,1,.65),transparent:true,opacity:.18,blending:THREE.AdditiveBlending,linewidth:2});
+  const ln=new THREE.Line(geo,mat);scene.add(ln);
+  auroraLines.push({ln,phase:b*1.2,speed:.4+b*.15,amp:1.5+b*.4,baseY:b*1.5-5});
+}
+function updateAurora(T,smile){
+  auroraLines.forEach((a,b)=>{
+    const arr=a.ln.geometry.attributes.position.array;
+    const seg=40;
+    for(let i=0;i<seg;i++){
+      const t=i/seg;
+      arr[i*3+1]=a.baseY+Math.sin(t*Math.PI*4+T*a.speed+a.phase)*a.amp*(1+smile*.8)+Math.sin(t*Math.PI*7+T*a.speed*1.3)*a.amp*.4;
+    }
+    a.ln.geometry.attributes.position.needsUpdate=true;
+    a.ln.material.opacity=.1+smile*.22+Math.sin(T*.8+a.phase)*.06;
+    a.ln.material.color.setHSL((b/AURORA_BANDS*.5+T*.02+smile*.15)%1,1,.7);
+  });
+}
+ 
+// ══════════════════════════════════════════════════════════
+// ☄️ COMET TRAILS — screaming across scene
+// ══════════════════════════════════════════════════════════
+const comets=[];
+const MAX_COMETS=12;
+function spawnComet(){
+  if(comets.length>=MAX_COMETS)return;
+  const side=Math.random()>.5?1:-1;
+  const seg=20;const pts=[];for(let i=0;i<seg;i++)pts.push(new THREE.Vector3());
+  const geo=new THREE.BufferGeometry().setFromPoints(pts);
+  const hue=Math.random();
+  const mat=new THREE.LineBasicMaterial({color:new THREE.Color().setHSL(hue,1,.9),transparent:true,opacity:.85,blending:THREE.AdditiveBlending});
+  const ln=new THREE.Line(geo,mat);scene.add(ln);
+  comets.push({ln,x:side*30,y:(Math.random()-.5)*16,z:(Math.random()-.5)*8-2,
+    vx:-side*(.4+Math.random()*.5),vy:(Math.random()-.5)*.08,vz:(Math.random()-.5)*.06,
+    len:2+Math.random()*3,seg,dead:false,hue});
+}
+setInterval(spawnComet,600);
+function updateComets(T){
+  for(let i=comets.length-1;i>=0;i--){
+    const c=comets[i];
+    c.x+=c.vx;c.y+=c.vy;c.z+=c.vz;
+    if(Math.abs(c.x)>32||Math.abs(c.y)>18){scene.remove(c.ln);comets.splice(i,1);continue;}
+    const arr=c.ln.geometry.attributes.position.array;
+    for(let j=0;j<c.seg;j++){
+      const t=j/c.seg;
+      arr[j*3]=c.x-c.vx*c.len*t*c.seg*.5;
+      arr[j*3+1]=c.y-c.vy*c.len*t*c.seg*.5+(Math.random()-.5)*.04;
+      arr[j*3+2]=c.z;
+    }
+    c.ln.geometry.attributes.position.needsUpdate=true;
+    c.ln.material.opacity=.6+Math.sin(T*5+c.hue*10)*.25;
+    c.ln.material.color.setHSL((c.hue+T*.03)%1,1,.9);
+  }
+}
+ 
+// ══════════════════════════════════════════════════════════
+// 🌀 PLASMA VORTEX — spinning cone of energy above face
+// ══════════════════════════════════════════════════════════
+const VORTEX_N=200;
+const vortexGeo=new THREE.BufferGeometry();
+const vortexPos=new Float32Array(VORTEX_N*3);
+const vortexCol=new Float32Array(VORTEX_N*3);
+for(let i=0;i<VORTEX_N;i++){
+  const c=new THREE.Color().setHSL(i/VORTEX_N,1,.8);
+  vortexCol[i*3]=c.r;vortexCol[i*3+1]=c.g;vortexCol[i*3+2]=c.b;
+}
+vortexGeo.setAttribute('position',new THREE.BufferAttribute(vortexPos,3));
+vortexGeo.setAttribute('color',new THREE.BufferAttribute(vortexCol,3));
+const vortexMesh=new THREE.Points(vortexGeo,new THREE.PointsMaterial({size:.12,vertexColors:true,transparent:true,opacity:0,sizeAttenuation:true,blending:THREE.AdditiveBlending,depthWrite:false}));
+scene.add(vortexMesh);
+function updateVortex(wx,wy,wz,T,smile){
+  const h=5+smile*3;const baseR=.2;
+  for(let i=0;i<VORTEX_N;i++){
+    const t=i/VORTEX_N;
+    const angle=t*Math.PI*10+T*2.5;
+    const r=baseR+t*(2+smile*1.5);
+    const y=wy+t*h+1;
+    vortexPos[i*3]=wx+Math.cos(angle)*r;
+    vortexPos[i*3+1]=y;
+    vortexPos[i*3+2]=wz+Math.sin(angle)*r*.5;
+  }
+  vortexGeo.attributes.position.needsUpdate=true;
+  vortexMesh.material.opacity=S.faceFound?(.15+smile*.6):0;
+}
+ 
+// ══════════════════════════════════════════════════════════
+// 💎 HOLOGRAPHIC FACE CLONE — ghost copy offset/rotated
+// ══════════════════════════════════════════════════════════
+const CLONE_N=300;
+const cloneGeo=new THREE.BufferGeometry();
+const clonePos=new Float32Array(CLONE_N*3);
+const cloneCol=new Float32Array(CLONE_N*3);
+for(let i=0;i<CLONE_N;i++){
+  const c=new THREE.Color().setHSL(i/CLONE_N*.3+.6,1,.7);
+  cloneCol[i*3]=c.r;cloneCol[i*3+1]=c.g;cloneCol[i*3+2]=c.b;
+}
+cloneGeo.setAttribute('position',new THREE.BufferAttribute(clonePos,3));
+cloneGeo.setAttribute('color',new THREE.BufferAttribute(cloneCol,3));
+const cloneMesh=new THREE.Points(cloneGeo,new THREE.PointsMaterial({size:.06,vertexColors:true,transparent:true,opacity:0,sizeAttenuation:true,blending:THREE.AdditiveBlending,depthWrite:false}));
+scene.add(cloneMesh);
+const FACE_SAMPLE_IDX=[1,33,263,61,291,199,152,10,234,454,68,298,293,63,336,296,66,107,105,70,159,145,386,374,13,14,17,0,37,267,78,308];
+function updateClone(wx,wy,wz,T,smile){
+  if(!S.faceFound||S.lm.length<400){cloneMesh.material.opacity*=.9;return;}
+  const W=innerWidth,H=innerHeight;
+  const offset=Math.sin(T*.8)*1.5;
+  let ci=0;
+  FACE_SAMPLE_IDX.forEach(idx=>{
+    if(ci>=CLONE_N)return;
+    const p=S.lm[idx];if(!p)return;
+    // convert screen -> rough 3D
+    const nx=(p.x/W-.5)*22+offset;
+    const ny=-(p.y/H-.5)*16;
+    // scatter 9 copies per point
+    for(let j=0;j<9&&ci<CLONE_N;j++,ci++){
+      clonePos[ci*3]=nx+(Math.random()-.5)*.4;
+      clonePos[ci*3+1]=ny+(Math.random()-.5)*.4;
+      clonePos[ci*3+2]=wz-2+Math.random()*.5;
+    }
+  });
+  cloneGeo.attributes.position.needsUpdate=true;
+  cloneMesh.material.opacity=smile*.25;
+}
+ 
+// ══════════════════════════════════════════════════════════
+// 🌟 SUPERNOVA BURST — one-shot on big smile
+// ══════════════════════════════════════════════════════════
+let lastSupernova=0;
+function trySupernova(wx,wy,wz,smile,T){
+  if(smile>.85&&Date.now()-lastSupernova>3000){
+    lastSupernova=Date.now();
+    for(let i=0;i<40;i++){
+      const θ=Math.random()*Math.PI*2,φ=Math.acos(2*Math.random()-1);
+      const speed=.3+Math.random()*.5;
+      const ln2=new THREE.Line(
+        new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(wx,wy,wz),new THREE.Vector3(wx+Math.sin(φ)*Math.cos(θ)*speed*20,wy+Math.sin(φ)*Math.sin(θ)*speed*20,wz+Math.cos(φ)*speed*8)]),
+        new THREE.LineBasicMaterial({color:new THREE.Color().setHSL(Math.random(),1,.95),transparent:true,opacity:.9,blending:THREE.AdditiveBlending})
+      );
+      scene.add(ln2);
+      let op=.9;const fade=()=>{op-=.018;ln2.material.opacity=op;if(op>0)requestAnimationFrame(fade);else scene.remove(ln2);};
+      setTimeout(fade,50+i*30);
+    }
+    spawnShockRing(wx,wy+2,wz,Math.random());
+    spawnShockRing(wx,wy+2,wz,Math.random()*.5+.5);
+  }
+}
+ 
 // ══════════════════════════════════════════════════════════
 // 🎆 FIREWORKS
 // ══════════════════════════════════════════════════════════
 const FWs=[];
 class FW{
-  constructor(ox,oy,oz,celeb){
+  constructor(ox,oy,oz,celeb,explodeY){
     this.dead=false;this.exploded=false;this.celeb=!!celeb;
     this.x=ox??((Math.random()-.5)*20);this.y=oy??-14;this.z=oz??((Math.random()-.5)*5);
-    this.tY=(oy??0)+4+Math.random()*7+(this.celeb?5:0);
+    this.tY=explodeY??((oy??0)+4+Math.random()*7+(this.celeb?5:0));
     this.vy=.16+Math.random()*.13;this.vx=(Math.random()-.5)*.04;this.vz=(Math.random()-.5)*.04;
     this.hue=Math.random();this.trail=[];this.tMax=24;
     const tp=new Float32Array(this.tMax*3);
@@ -487,16 +982,38 @@ class FW{
     let fo=1;const fde=()=>{fo-=.05;fl.material.opacity=fo;fl.scale.setScalar(1+(1-fo)*7);if(fo>0)requestAnimationFrame(fde);else scene.remove(fl);};fde();
   }
 }
-
+ 
 function spawnFaceFW(){
-  const wx=S.fx*13,wy=S.fy*8;
-  for(let i=0;i<5;i++) setTimeout(()=>FWs.push(new FW(wx+(Math.random()-.5)*5,wy-5,(Math.random()-.5)*3,S.celeb)),i*90);
+  // Face center in world coords
+  const wx=S.fx*13, wy=S.fy*8;
+  // Face top = wy + ~4 units (forehead), explode above that
+  const faceTopY = wy + S.fh/innerHeight*14; // approx world units above nose
+  // Launch from both sides of face, explode above forehead
+  const sides=[-1,1,-1,1,0];
+  for(let i=0;i<5;i++) setTimeout(()=>{
+    const side=sides[i];
+    const launchX=wx + side*(2+Math.random()*4); // sides of face
+    const launchY=wy - 2;                          // chin level
+    const explodeY=faceTopY + 3 + Math.random()*4; // well above forehead
+    FWs.push(new FW(launchX, launchY, (Math.random()-.5)*3, S.celeb, explodeY));
+  }, i*110);
 }
 function fwLoop(){
-  setTimeout(()=>{if(S.cardOn&&FWs.length<(S.celeb?50:20))FWs.push(new FW(null,null,null,S.celeb));fwLoop();},S.celeb?150:950);
+  setTimeout(()=>{
+    if(S.cardOn&&FWs.length<(S.celeb?50:20)){
+      // Spread launches: random x centered on face but spread wide
+      const wx=S.fx*13, wy=S.fy*8;
+      const faceTopY = wy + S.fh/innerHeight*14;
+      const lx = wx + (Math.random()-.5)*18;   // wide horizontal spread
+      const ly = wy - 3;                         // below face
+      const ty = faceTopY + 2 + Math.random()*6; // target: above forehead
+      FWs.push(new FW(lx, ly, (Math.random()-.5)*5, S.celeb, ty));
+    }
+    fwLoop();
+  },S.celeb?160:950);
 }
 fwLoop();
-
+ 
 // ══════════════════════════════════════════════════════════
 // 2D FACE OVERLAY — GODMODE VERSION
 // ══════════════════════════════════════════════════════════
@@ -512,17 +1029,17 @@ const LTRI=[[10,338,297],[338,10,109],[234,93,132],[93,234,127],[152,148,176],[1
 const RTRI=[[297,332,284],[332,297,338],[132,172,58],[172,132,93],[176,149,150],[149,176,148],[159,158,157],[158,159,160],[163,144,145],[144,163,7],[154,155,133],[155,154,153],[386,387,388],[387,386,385],[381,380,374],[380,381,382],[390,249,263],[249,390,373]];
 const CHEEK_L=[50,101,36,206,207,187,123,116,143,35,31,228,229,230];
 const CHEEK_R=[280,331,266,436,437,417,352,345,372,265,261,448,449,450];
-
+ 
 // Extra face mesh lines for dramatic effect
 const EXTRA_LINES=[];
 for(let i=0;i<30;i++) EXTRA_LINES.push([Math.floor(Math.random()*400)+33,Math.floor(Math.random()*400)+33]);
-
+ 
 function drawFace(){
   cx.clearRect(0,0,c2.width,c2.height);
   if(!S.faceFound||S.lm.length<400)return;
   const lm=S.lm, T=S.T, sm=S.smile, pu=.5+Math.sin(T*3.5)*.5;
   const nose=lm[1];
-
+ 
   // ── LAYER 1: FULL MESH TRIANGLES ──
   cx.save();
   const baseAlpha=.05+sm*.1;
@@ -534,7 +1051,7 @@ function drawFace(){
     cx.fillStyle=`hsla(${hue},100%,50%,${baseAlpha*.35})`;cx.fill();
   });
   cx.restore();
-
+ 
   // ── LAYER 2: ANIMATED RADIAL GRID LINES FROM NOSE ──
   if(nose){
     cx.save();
@@ -549,7 +1066,7 @@ function drawFace(){
     }
     cx.restore();
   }
-
+ 
   // ── LAYER 3: FACE OVAL (animated dash) ──
   cx.save();
   cx.beginPath();
@@ -577,7 +1094,7 @@ function drawFace(){
     cx.closePath();cx.fillStyle=fg;cx.fill();
   }
   cx.restore();
-
+ 
   // ── LAYER 4: EYES — triple ring + iris ──
   [LEYE,REYE].forEach((eye,ei)=>{
     cx.save();
@@ -590,7 +1107,7 @@ function drawFace(){
     cx.beginPath();eye.forEach((idx,i)=>{const p=lm[idx];if(!p)return;i===0?cx.moveTo(p.x,p.y):cx.lineTo(p.x,p.y);});
     cx.closePath();cx.strokeStyle=`rgba(150,0,255,${.15+sm*.2})`;cx.lineWidth=.7;cx.stroke();
     cx.restore();
-
+ 
     // Iris
     const irisIdx=ei===0?468:473;
     const iris=lm[irisIdx]||lm[ei===0?159:386];
@@ -616,7 +1133,7 @@ function drawFace(){
       cx.beginPath();cx.arc(iris.x,iris.y,7,0,Math.PI*2);cx.fillStyle=`rgba(200,255,255,${.12+sm*.1})`;cx.fill();
     }
   });
-
+ 
   // ── LAYER 5: BROWS (glowing) ──
   [LBROW,RBROW].forEach((brow,bi)=>{
     cx.save();cx.beginPath();
@@ -628,7 +1145,7 @@ function drawFace(){
     cx.strokeStyle=`rgba(0,180,255,${.12+sm*.15})`;cx.lineWidth=1;cx.stroke();
     cx.restore();
   });
-
+ 
   // ── LAYER 6: MOUTH (rainbow on smile) ──
   cx.save();
   cx.beginPath();MOUTH.forEach((idx,i)=>{const p=lm[idx];if(!p)return;i===0?cx.moveTo(p.x,p.y):cx.lineTo(p.x,p.y);});
@@ -648,17 +1165,17 @@ function drawFace(){
   cx.beginPath();MTHIN.forEach((idx,i)=>{const p=lm[idx];if(!p)return;i===0?cx.moveTo(p.x,p.y):cx.lineTo(p.x,p.y);});
   cx.closePath();cx.strokeStyle=`rgba(0,200,80,${.2+sm*.35})`;cx.lineWidth=.8;cx.stroke();
   cx.restore();
-
+ 
   // ── LAYER 7: NOSE LINE ──
   cx.save();cx.beginPath();NOSE.forEach((idx,i)=>{const p=lm[idx];if(!p)return;i===0?cx.moveTo(p.x,p.y):cx.lineTo(p.x,p.y);});
   cx.strokeStyle=`rgba(0,200,180,${.28+sm*.18})`;cx.lineWidth=1.1;cx.stroke();cx.restore();
-
+ 
   // ── LAYER 8: CHEEK CONTOURS ──
   [CHEEK_L,CHEEK_R].forEach(cheek=>{
     cx.save();cx.beginPath();cheek.forEach((idx,i)=>{const p=lm[idx];if(!p)return;i===0?cx.moveTo(p.x,p.y):cx.lineTo(p.x,p.y);});
     cx.strokeStyle=`rgba(180,0,255,${.1+sm*.18+pu*.05})`;cx.lineWidth=.8;cx.stroke();cx.restore();
   });
-
+ 
   // ── LAYER 9: FOREHEAD HUD LINES ──
   const fh=lm[10];
   if(fh){
@@ -675,7 +1192,7 @@ function drawFace(){
       cx.beginPath();cx.moveTo(bx,by);cx.lineTo(bx+(bi?12:-12),by);cx.moveTo(bx,by);cx.lineTo(bx,by+12);cx.stroke();cx.restore();
     });
   }
-
+ 
   // ── LAYER 10: ROTATING SCAN ARCS ──
   if(nose){
     for(let i=0;i<3;i++){
@@ -693,7 +1210,7 @@ function drawFace(){
       cx.strokeStyle=`rgba(255,100,255,${.12+sm*.14})`;cx.lineWidth=.8;cx.stroke();cx.restore();
     }
   }
-
+ 
   // ── LAYER 11: SCAN LINE (horizontal) ──
   if(nose){
     const sy=nose.y+Math.sin(T*2.8)*100;
@@ -706,7 +1223,7 @@ function drawFace(){
     svg.addColorStop(0,'rgba(0,180,255,0)');svg.addColorStop(.5,`rgba(0,180,255,${.12+sm*.14})`);svg.addColorStop(1,'rgba(0,180,255,0)');
     cx.fillStyle=svg;cx.fillRect(sx-4,0,8,c2.height);
   }
-
+ 
   // ── LAYER 12: NOSE TIP GLOW DOT ──
   if(nose){
     cx.save();
@@ -716,7 +1233,7 @@ function drawFace(){
     cx.beginPath();cx.arc(nose.x,nose.y,3,0,Math.PI*2);cx.fillStyle='rgba(255,255,255,.95)';cx.fill();
     cx.restore();
   }
-
+ 
   // ── LAYER 13: SMILE BURST PARTICLES ──
   if(sm>.3&&nose){
     const mc=lm[13]||nose;
@@ -732,7 +1249,7 @@ function drawFace(){
       cx.fillStyle=`rgba(255,255,255,${Math.random()*.5+.2})`;cx.fill();
     }
   }
-
+ 
   // ── LAYER 14: CHEEK SCAN ARCS ──
   const chL=lm[234],chR=lm[454];
   if(chL&&chR){
@@ -745,7 +1262,7 @@ function drawFace(){
       }
     });
   }
-
+ 
   // ── LAYER 15: DATA READOUT ──
   if(nose){
     const flip=nose.x>c2.width/2;
@@ -765,7 +1282,7 @@ function drawFace(){
     cx.strokeStyle=`rgba(0,255,180,${.12+sm*.1})`;cx.lineWidth=.6;cx.stroke();
     cx.restore();
   }
-
+ 
   // ── LAYER 16: MOUTH OPEN AURA ──
   if(S.mouthOpen>.1){
     const mc=lm[13];
@@ -780,7 +1297,7 @@ function drawFace(){
       cx.restore();
     }
   }
-
+ 
   // ── LAYER 17: EXTRA CROSS LINES ──
   cx.save();
   EXTRA_LINES.forEach(([a,b])=>{
@@ -789,15 +1306,170 @@ function drawFace(){
     cx.strokeStyle=`hsla(${(T*40+a)%360},80%,60%,${.018+sm*.025})`;cx.lineWidth=.4;cx.stroke();
   });
   cx.restore();
+ 
+  // ── LAYER 18: 2D HEART GLOW ON EACH IRIS ──
+  // Draws a 2D heart icon centered on each iris with glow, beat pulse and sparkles
+  function draw2DHeart(ix, iy, sz, beat2d, smileA, hueShift){
+    cx.save();
+    cx.translate(ix, iy);
+    // beat scale
+    const sc2 = sz * (1 + beat2d * 0.35 + smileA * 0.18);
+    cx.scale(sc2, sc2);
+ 
+    // Outer glow layers (multiple passes, additive feel via alpha)
+    for(let g=4; g>=1; g--){
+      cx.save();
+      cx.scale(1 + g*.18, 1 + g*.18);
+      const ga = (0.08 + smileA*.12) / g;
+      const gh = hueShift + g*15;
+      cx.fillStyle=`hsla(${gh},100%,65%,${ga})`;
+      cx.beginPath();
+      // heart path centred at 0,0
+      cx.moveTo(0, -0.35);
+      cx.bezierCurveTo( 0.5,  -0.85,  1.1,  -0.1,   0,  0.65);
+      cx.bezierCurveTo(-1.1,  -0.1,  -0.5,  -0.85,  0, -0.35);
+      cx.fill();
+      cx.restore();
+    }
+ 
+    // Main filled heart
+    const hg = cx.createRadialGradient(0,-0.1,0, 0,0,1.1);
+    hg.addColorStop(0,   `hsla(${hueShift+30},100%,90%,${0.92+beat2d*.08})`);
+    hg.addColorStop(0.35,`hsla(${hueShift},100%,60%,${0.88+beat2d*.1})`);
+    hg.addColorStop(1,   `hsla(${hueShift-20},100%,35%,${0.75})`);
+    cx.fillStyle = hg;
+    cx.beginPath();
+    cx.moveTo(0, -0.35);
+    cx.bezierCurveTo( 0.5, -0.85,  1.1, -0.1,  0,  0.65);
+    cx.bezierCurveTo(-1.1, -0.1,  -0.5, -0.85, 0, -0.35);
+    cx.fill();
+ 
+    // Specular highlight
+    cx.fillStyle=`rgba(255,255,255,${0.25+beat2d*.2})`;
+    cx.beginPath();
+    cx.ellipse(-0.25,-0.38, 0.22,0.14, -0.5,0,Math.PI*2);
+    cx.fill();
+ 
+    // Sparkle dots orbiting heart on smile
+    if(smileA > 0.2){
+      const nSp = Math.floor(4 + smileA*8);
+      for(let s=0;s<nSp;s++){
+        const a = (s/nSp)*Math.PI*2 + T*2.5;
+        const sr = 1.3 + smileA*.6 + Math.sin(T*4+s)*.2;
+        const sx2 = Math.cos(a)*sr, sy2 = Math.sin(a)*sr*.75;
+        const spAlpha = 0.4+smileA*.55;
+        const spH = (hueShift + s*40 + T*60)%360;
+        cx.beginPath();
+        cx.arc(sx2, sy2, 0.1+Math.random()*.08, 0, Math.PI*2);
+        cx.fillStyle=`hsla(${spH},100%,80%,${spAlpha})`;
+        cx.fill();
+      }
+    }
+ 
+    // Beat ring — expands on each beat
+    if(beat2d > 0.1){
+      const br = 1.2 + (1-beat2d)*1.8;
+      cx.beginPath();cx.arc(0,0,br,0,Math.PI*2);
+      cx.strokeStyle=`hsla(${hueShift},100%,80%,${beat2d*.6})`;
+      cx.lineWidth=0.12;cx.stroke();
+    }
+ 
+    cx.restore();
+  }
+ 
+  // Get iris screen coords (mirrored canvas — already mirrored by transform)
+  const iL2 = lm[468] || lm[159];
+  const iR2 = lm[473] || lm[386];
+  if(iL2 && iR2){
+    const faceW2 = lm[454]&&lm[234] ? Math.abs(lm[454].x-lm[234].x) : 260;
+    const heartSz = faceW2 * 0.055; // scale with face
+    const beat2d = heartBeat;       // shared beat from 3D system
+    const hueL = (T*30)%360;         // slowly cycling hue — left
+    const hueR = (T*30 + 180)%360;   // opposite hue — right
+    draw2DHeart(iL2.x, iL2.y, heartSz, beat2d, sm, hueL);
+    draw2DHeart(iR2.x, iR2.y, heartSz, beat2d, sm, hueR);
+  }
 }
-
+ 
 // ── GLITCH FX CANVAS ──
 let glitchTimer=0;
+// Matrix rain columns
+const matrixCols=[];
+for(let i=0;i<Math.floor(innerWidth/18);i++) matrixCols.push({x:i*18,y:Math.random()*-500,speed:2+Math.random()*4,chars:'01アイウエオカキクケコﾊﾞ░▒▓█◆◇▲△☆★♦♠'.split('')});
+ 
 function drawGlitch(){
   gx.clearRect(0,0,cg.width,cg.height);
   glitchTimer+=.016;
+ 
+  // ── MATRIX RAIN (subtle, edges) ──
+  gx.font='11px monospace';
+  matrixCols.forEach(col=>{
+    if(Math.random()<.015){
+      const ch=col.chars[Math.floor(Math.random()*col.chars.length)];
+      const alpha=.06+S.smile*.04;
+      gx.fillStyle=`rgba(0,255,180,${alpha})`;
+      gx.fillText(ch,col.x,col.y);
+      col.y+=col.speed;
+      if(col.y>cg.height+20)col.y=Math.random()*-200;
+    }
+  });
+ 
   if(!S.faceFound)return;
-  // Random horizontal glitch slices
+ 
+  // ── FLOATING "GOD MODE" TEXT ABOVE FACE ──
+  const nose=S.lm[1];const fh2=S.lm[10];
+  if(nose&&fh2){
+    const tx=nose.x, ty=fh2.y - 85;
+    gx.save();
+    gx.font=`bold ${12+S.smile*6|0}px Orbitron, monospace`;
+    gx.textAlign='center';
+    const ta=.15+S.smile*.5;
+    // glow
+    gx.shadowColor=`rgba(0,255,180,${ta*1.5})`;gx.shadowBlur=12;
+    gx.fillStyle=`rgba(0,255,180,${ta})`;
+    gx.fillText('GOD MODE',tx,ty);
+    // second line
+    gx.font=`${9+S.smile*3|0}px Orbitron, monospace`;
+    gx.fillStyle=`rgba(0,200,255,${ta*.7})`;
+    gx.fillText(`SMILE ${Math.round(S.smile*100)}% • AI ACTIVE`,tx,ty+18);
+    gx.shadowBlur=0;gx.shadowColor='transparent';
+    gx.textAlign='left';
+    gx.restore();
+  }
+ 
+  // ── 2D ENERGY TENDRILS from eyes on canvas ──
+  const iL=S.lm[468]||S.lm[159], iR=S.lm[473]||S.lm[386];
+  if(iL&&iR&&S.smile>.25){
+    [iL,iR].forEach(iris=>{
+      for(let t=0;t<3;t++){
+        const len=40+S.smile*80;
+        const a=Math.random()*Math.PI*2;
+        let px=iris.x,py=iris.y;
+        gx.save();gx.beginPath();gx.moveTo(px,py);
+        for(let s=0;s<8;s++){
+          px+=Math.cos(a+(Math.random()-.5)*.8)*len/8;
+          py+=(Math.random()-.5)*6;
+          gx.lineTo(px,py);
+        }
+        gx.strokeStyle=`rgba(0,255,220,${.15+S.smile*.2})`;gx.lineWidth=.8;gx.stroke();gx.restore();
+      }
+    });
+  }
+ 
+  // ── RAINBOW AURA AROUND FACE OVAL on big smile ──
+  if(S.smile>.5&&nose){
+    gx.save();
+    const aR=S.fw*.65+S.smile*20;
+    const hueShift=(glitchTimer*40)%360;
+    for(let i=0;i<6;i++){
+      gx.beginPath();gx.arc(nose.x,nose.y-S.fh*.1,aR+i*6,0,Math.PI*2);
+      gx.strokeStyle=`hsla(${(hueShift+i*60)%360},100%,65%,${.04+S.smile*.06-i*.008})`;
+      gx.lineWidth=2;gx.stroke();
+    }
+    gx.restore();
+  }
+ 
+  // ── Random horizontal glitch slices ──
   if(Math.random()<.04+S.smile*.06){
     const y=Math.random()*cg.height;
     const h=2+Math.random()*12;
@@ -809,7 +1481,7 @@ function drawGlitch(){
     gx.fillRect(0,y,cg.width,h);
     gx.restore();
   }
-  // RGB channel split lines
+  // ── RGB channel split lines ──
   if(Math.random()<.02+S.smile*.04){
     const y=Math.random()*cg.height,h=Math.random()*4+1;
     gx.save();gx.globalAlpha=.08+Math.random()*.12;
@@ -818,7 +1490,7 @@ function drawGlitch(){
     gx.restore();
   }
 }
-
+ 
 // ══════════════════════════════════════════════════════════
 // CAMERA + TENSORFLOW SETUP
 // ══════════════════════════════════════════════════════════
@@ -827,7 +1499,7 @@ document.getElementById('startBtn').addEventListener('click',async()=>{
   document.getElementById('cprompt').style.display='none';
   document.getElementById('ldseq').style.display='flex';
   const setTxt=t=>document.getElementById('ldtxt').textContent=t;
-
+ 
   setTxt('Activando cámara...');
   try{
     let stream=null;
@@ -850,10 +1522,10 @@ document.getElementById('startBtn').addEventListener('click',async()=>{
       setTxt('Sin cámara — modo visual');
     }
   }catch(e){setTxt('Sin cámara — modo visual');console.warn(e);}
-
+ 
   setTxt('TensorFlow.js WebGL...');
   await tf.setBackend('webgl');await tf.ready();
-
+ 
   setTxt('Cargando FaceMesh AI 468 landmarks...');
   try{
     detector=await faceLandmarksDetection.load(
@@ -875,7 +1547,7 @@ document.getElementById('startBtn').addEventListener('click',async()=>{
   document.getElementById('intro').classList.add('gone');
   setTimeout(()=>{document.getElementById('intro').style.display='none';document.getElementById('card').classList.add('show');S.cardOn=true;},1200);
 });
-
+ 
 // FACE DETECTION LOOP
 async function faceLoop(){
   if(!detector)return;
@@ -890,13 +1562,13 @@ async function faceLoop(){
       document.getElementById('smbox').classList.add('on');
       document.getElementById('scanStatus')?.classList.add('hide');
       document.getElementById('pcnt').textContent=S.lm.length;
-
+ 
       const nose=S.lm[1];
       S.fx=(nose.x/W-.5)*2; S.fy=-(nose.y/H-.5)*2;
-
+ 
       const top=S.lm[10],bot=S.lm[152];
       S.fh=bot?Math.abs(bot.y-top.y):260; S.fw=S.fh*.8;
-
+ 
       // Smile
       const mL=S.lm[61],mR=S.lm[291],mT=S.lm[13],mB=S.lm[14];
       const fW=S.lm[234]&&S.lm[454]?Math.abs(S.lm[454].x-S.lm[234].x):300;
@@ -907,7 +1579,7 @@ async function faceLoop(){
       // Tilt
       const fL=S.lm[234],fR=S.lm[454];
       if(fL&&fR)S.tilt=(fR.y-fL.y)/(fW||1);
-
+ 
       // Update UI
       const p=Math.round(S.smile*100);
       document.getElementById('smfill').style.width=p+'%';
@@ -920,7 +1592,7 @@ async function faceLoop(){
       const bx=Math.max(10,Math.min(W-180,nose.x+S.fw*.55+10));
       const by=Math.max(10,Math.min(H-110,nose.y-55));
       sm.style.left=bx+'px';sm.style.top=by+'px';sm.style.transform='none';
-
+ 
       // Smile fireworks!
       if(S.smile>.6&&Date.now()-S.lastFW>900&&S.cardOn){
         S.lastFW=Date.now();spawnFaceFW();
@@ -936,7 +1608,7 @@ async function faceLoop(){
   }catch(e){}
   requestAnimationFrame(faceLoop);
 }
-
+ 
 // ══════════════════════════════════════════════════════════
 // MAIN RENDER LOOP
 // ══════════════════════════════════════════════════════════
@@ -945,7 +1617,7 @@ function animate(){
   S.T+=.007;S._ff++;
   const now=performance.now();
   if(now-S._ft>=1000){S.fps=S._ff;S._ff=0;S._ft=now;document.getElementById('fpsd').textContent=S.fps+' FPS';}
-
+ 
   // BH
   dMat.uniforms.T.value=S.T;
   dMat.uniforms.smile.value+=(S.smile-dMat.uniforms.smile.value)*.07;
@@ -955,18 +1627,18 @@ function animate(){
   BHG.rotation.y=S.T*.006;BHG.rotation.x=Math.sin(S.T*.4)*.05+S.smile*.1;
   BHG.children[BHG.children.length-1].material.uniforms&&(BHG.children[BHG.children.length-1].material.uniforms.smile.value+=(S.smile-BHG.children[BHG.children.length-1].material.uniforms.smile.value)*.07);
   for(const r of prings)r.rotation.y+=r.userData.sp;
-
+ 
   // Galaxy (react to smile)
   const gspd=1+S.smile*.8;
   gals[0].rotation.y=S.T*.02*gspd;gals[1].rotation.y=-S.T*.016*gspd;
   gals[2].rotation.y=S.T*.026*gspd;gals[3].rotation.y=-S.T*.019*gspd;gals[4].rotation.y=S.T*.03*gspd;
-
+ 
   // Camera follows face
   const tx=S.fx*3,ty=S.fy*2.2;
   cam.position.x+=(tx-cam.position.x)*.04;
   cam.position.y+=(ty-cam.position.y)*.04;
   cam.lookAt(0,0,0);
-
+ 
   // Face glow sphere
   const wx=S.fx*13, wy=S.fy*8;
   fGS.position.set(wx,wy,-2);
@@ -974,7 +1646,7 @@ function animate(){
   fGS.material.uniforms.T.value=S.T;
   fGS.scale.setScalar(S.faceFound?1+S.smile*.7:.3);
   fGS.material.opacity=S.faceFound?.9:.0;
-
+ 
   // Halos
   haloMesh.position.set(wx,wy,-2);
   haloMesh.rotation.x=S.T*.6+S.tilt;haloMesh.rotation.y=S.T*.4;
@@ -982,12 +1654,13 @@ function animate(){
   halo2Mesh.position.set(wx,wy,-2);
   halo2Mesh.rotation.x=-S.T*.5;halo2Mesh.rotation.z=S.T*.3+S.tilt;
   halo2Mat.opacity=S.faceFound?.08+S.smile*.25:0;
-
+ 
   // Eye particles (3D)
   const lEyeW=S.faceFound&&S.lm[159]?{x:S.lm[159].x/innerWidth*26-13,y:-(S.lm[159].y/innerHeight*20-10),z:0}:null;
   const rEyeW=S.faceFound&&S.lm[386]?{x:S.lm[386].x/innerWidth*26-13,y:-(S.lm[386].y/innerHeight*20-10),z:0}:null;
   updateEyeParticles(lEyeW,rEyeW);
-
+  updateHearts(S.T);
+ 
   // Orbit particles
   for(let i=0;i<OP_TOT;i++){
     const o=opM[i];
@@ -1001,7 +1674,36 @@ function animate(){
   opG.attributes.position.needsUpdate=true;
   opMesh.material.opacity=S.faceFound?.88:.2;
   opMesh.material.size=.1+S.smile*.05;
-
+ 
+  // ── NEW EPIC EFFECTS ──
+  // DNA helix orbiting face
+  updateDNA(wx, wy, -2, S.T, S.smile);
+ 
+  // Lightning tendrils from face
+  updateLightning(wx, wy, -1, S.T, S.smile);
+ 
+  // Shockwave rings
+  updateShockRings();
+  // spawn a ring every now and then on high smile
+  if(S.faceFound && S.smile>.5 && Math.random()<.04+S.smile*.05)
+    spawnShockRing(wx, wy+S.fh/innerHeight*7+1, -1, Math.random());
+ 
+  // Aurora ribbons
+  updateAurora(S.T, S.smile);
+ 
+  // Comet trails
+  updateComets(S.T);
+ 
+  // Plasma vortex above face
+  const faceTopW = wy + S.fh/innerHeight*14 + 1;
+  updateVortex(wx, faceTopW - 2, -1, S.T, S.smile);
+ 
+  // Holographic ghost clone
+  updateClone(wx, wy, -2, S.T, S.smile);
+ 
+  // Supernova on mega smile
+  trySupernova(wx, wy, -1, S.smile, S.T);
+ 
   // Crystals
   for(const cr of crystals){
     cr.rotation.x+=cr.userData.rx;cr.rotation.y+=cr.userData.ry;
@@ -1010,30 +1712,32 @@ function animate(){
     if(Math.abs(cr.position.y)>12)cr.userData.vy*=-1;
     cr.material.opacity=S.faceFound?.15+S.smile*.2:.08;
   }
-
+ 
   // Warp stars
   const wa=wG.attributes.position.array;
   for(let i=0;i<WN;i++){wa[i*3+2]-=wV[i]*(1+S.smile*.5);if(wa[i*3+2]<-14){wa[i*3]=(Math.random()-.5)*40;wa[i*3+1]=(Math.random()-.5)*30;wa[i*3+2]=14;}}
   wG.attributes.position.needsUpdate=true;
-
+ 
   // Fireworks
   for(let i=FWs.length-1;i>=0;i--){FWs[i].update();if(FWs[i].dead)FWs.splice(i,1);}
-
+ 
   if(S.celeb){
     cam.position.x=Math.sin(S.T*.85)*6;cam.position.z=20+Math.sin(S.T*.32)*5;cam.position.y=Math.cos(S.T*.48)*3;
     cam.lookAt(0,0,0);gals.forEach((g,i)=>g.rotation.y=S.T*(.08+i*.015)*(i%2?1:-1));
   }
-
+ 
   renderer.render(scene,cam);
   drawFace();
   drawGlitch();
 }
 animate();
-
+ 
 // CELEBRATE
 document.getElementById('mainBtn').addEventListener('click',()=>{
   S.celeb=true;document.getElementById('cel').classList.add('show');
   for(let i=0;i<50;i++) setTimeout(()=>FWs.push(new FW(null,null,null,true)),i*70);
+  // Shockwave cascade
+  for(let i=0;i<8;i++) setTimeout(()=>spawnShockRing(S.fx*13,S.fy*8+4,-1,i/8),i*200);
   for(let i=0;i<200;i++){
     setTimeout(()=>{
       const θ=Math.random()*Math.PI*2,φ=Math.random()*Math.PI,r=Math.random()*7+2;
@@ -1045,7 +1749,7 @@ document.getElementById('mainBtn').addEventListener('click',()=>{
     },i*12);
   }
 });
-
+ 
 window.addEventListener('resize',()=>{
   cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();
   renderer.setSize(innerWidth,innerHeight);
